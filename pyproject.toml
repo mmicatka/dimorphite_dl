@@ -1,9 +1,7 @@
 [project]
-authors = [
-    {name = "Durrant Lab @ Pitt", email = "durrantj@pitt.edu"}
-]
+authors = [{ name = "Durrant Lab @ Pitt", email = "durrantj@pitt.edu" }]
 maintainers = [
-    {name = "Alex M. Maldonado", email = "alex.maldonado@pitt.edu"}
+    { name = "Alex M. Maldonado", email = "alex.maldonado@pitt.edu" },
 ]
 description = "Adds hydrogen atoms to molecular representations as specified by pH"
 name = "dimorphite_dl"
@@ -25,10 +23,9 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Chemistry",
 ]
 
-# TODO: Keep this here until pixi releases building capabilities
 dependencies = [
     "loguru>=0.7.2,<0.8",
-    "rdkit>=2020.3.3,<2026",
+    "rdkit>=2026.3.4",
 ]
 
 [project.urls]
@@ -54,4 +51,3 @@ dimorphite_dl = ["smarts/*.smarts"]
 write_to = "dimorphite_dl/_version.py"
 version_scheme = "guess-next-dev"
 local_scheme = "node-and-timestamp"
-
